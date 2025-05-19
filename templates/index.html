@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News Monitoring System</title>
+    <style>
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7fa;
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            min-height: 100vh;
+            padding: 20px;
+            padding-bottom: 50px;
+        }
+
+        header {
+            width: 100%;
+            max-width: 1200px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .logo {
+            font-size: 36px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .logo span {
+            color: #e63946;
+        }
+
+        .tagline {
+            font-size: 18px;
+            color: #6c757d;
+            margin-bottom: 20px;
+        }
+
+        .fetch-button {
+            padding: 10px 20px;
+            background-color: #1d3557;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 0.3s;
+            margin-top: 10px;
+        }
+
+        .fetch-button:hover {
+            background-color: #457b9d;
+        }
+
+        .critical-news-container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 20px 0;
+            padding: 10px;
+            background-color: #ffe5e5;
+            border: 2px solid #ff0000;
+            border-radius: 8px;
+        }
+
+        .critical-news-container strong {
+            font-size: 20px;
+            color: #d9534f;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .critical-news-item {
+            margin-bottom: 10px;
+            font-size: 18px;
+            font-weight: bold;
+            color: #d9534f;
+        }
+
+        .critical-news-item a {
+            text-decoration: none;
+            color: #d9534f;
+        }
+
+        .critical-news-item a:hover {
+            text-decoration: underline;
+        }
+
+        .news-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            width: 100%;
+            max-width: 1200px;
+            margin-top: 20px;
+            display: none; 
+        }
+
+        .news-card {
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+
+        .news-card:hover {
+            transform: scale(1.02);
+        }
+
+        .news-image {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .news-content {
+            padding: 15px;
+        }
+
+        .news-title {
+            font-size: 20px;
+            margin-bottom: 10px;
+            color: #1d3557;
+            font-weight: bold;
+            line-height: 1.4;
+        }
+
+        .news-description {
+            font-size: 16px;
+            color: #4a4a4a;
+            margin-bottom: 10px;
+        }
+
+        .news-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 10px;
+        }
+
+        .news-source {
+            font-size: 14px;
+            color: #007bff;
+            text-decoration: none;
+        }
+
+        .news-source:hover {
+            text-decoration: underline;
+        }
+
+        .news-time {
+            font-size: 12px;
+            color: #aaa;
+        }
+
+        footer {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: #f4f7fa; 
+            text-align: center;
+            padding: 10px 0; 
+            font-size: 14px;
+            color: #6c757d;
+        }
+
+        footer a {
+            color: #007bff;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">Global <span> News Monitoring</span> Using NLP</div>
+        <div class="tagline">Stay Updated with the Latest News Around the Globe</div>
+        <button class="fetch-button">Fetch Latest News</button>
+    </header>
+
+    <div class="critical-news-container" id="critical-news-container">
+        <strong>Latest Critical News:</strong>
+        
+    </div>
+
+    <div class="news-container" id="news-container">
+        
+    </div>
+
+    <footer>
+        &copy; 2024 Global News Monitoring System. All rights reserved.
+    </footer>
+    <script src="/static/app.js"></script>
+</body>
+</html>
